@@ -14,7 +14,9 @@ class MainActivity : ComponentActivity() {
 
         // osmdroid: ត្រូវការ user agent និងកន្លែងរក្សា cache tile
         Configuration.getInstance().load(this, getSharedPreferences("osmdroid", MODE_PRIVATE))
-        Configuration.getInstance().userAgentValue = packageName
+        // OSM blocks generic agents such as "com.example..." — use a unique app name
+        Configuration.getInstance().userAgentValue =
+            "SpeedGuardKH/${BuildConfig.VERSION_NAME} (+https://github.com/hymkim546-create/app)"
 
         // កុំឲ្យអេក្រង់បិទពេលកំពុងបើកបរ
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)

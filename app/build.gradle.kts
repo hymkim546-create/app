@@ -13,8 +13,8 @@ android {
         applicationId = "com.example.speedguard"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
     buildTypes {
@@ -28,7 +28,10 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
-    buildFeatures { compose = true }
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
 
     // កុំបង្រួម (compress) ឯកសារ model ដើម្បីឲ្យ TFLite អាច memory-map បាន
     androidResources { noCompress += "tflite" }

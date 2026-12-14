@@ -14,6 +14,7 @@ import org.osmdroid.tileprovider.tilesource.TileSourceFactory
 import org.osmdroid.util.GeoPoint
 import org.osmdroid.views.CustomZoomButtonsController
 import org.osmdroid.views.MapView
+import org.osmdroid.views.overlay.CopyrightOverlay
 import org.osmdroid.views.overlay.Marker
 import org.osmdroid.views.overlay.Polyline
 
@@ -46,6 +47,7 @@ fun OsmMap(position: GeoPoint?, path: List<GeoPoint>, modifier: Modifier = Modif
     }
 
     DisposableEffect(lifecycleOwner) {
+        mapView.overlays.add(CopyrightOverlay(context)) // "© OpenStreetMap contributors"
         mapView.overlays.add(route)
         mapView.overlays.add(marker)
         val observer = LifecycleEventObserver { _, e ->
