@@ -13,8 +13,8 @@ android {
         applicationId = "com.example.speedguard"
         minSdk = 26
         targetSdk = 35
-        versionCode = 4
-        versionName = "1.3"
+        versionCode = 5
+        versionName = "1.4"
     }
 
     // key ថេរ — ដើម្បីឲ្យ APK ថ្មីដំឡើងពីលើកំណែចាស់បាន
