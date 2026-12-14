@@ -1,0 +1,4 @@
+ដាក់ឯកសារ speed_sign.tflite នៅក្នុង folder នេះ។
+Label នីមួយៗត្រូវមានលេខល្បឿន ឧ. speed_limit_40, speed_limit_60, speed_limit_80
+បើគ្មាន model កម្មវិធីនៅតែដំណើរការ (GPS, Map, Voice, History) ប៉ុន្តែ AI Camera ត្រូវបិទ
+ហើយអ្នកអាចចុចលើស្លាកល្បឿនដើម្បីកំណត់ដោយដៃ។
