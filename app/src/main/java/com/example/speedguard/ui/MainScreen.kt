@@ -92,6 +92,7 @@ private fun SpeedPanel(state: UiState, onManualLimit: (Int?) -> Unit) {
                 },
                 color = Color.White, fontSize = 14.sp,
             )
+            Text("v${com.example.speedguard.BuildConfig.VERSION_NAME}", color = Color.White.copy(alpha = 0.5f), fontSize = 12.sp)
         }
         SpeedLimitSign(state.speedLimit, onManualLimit)
     }

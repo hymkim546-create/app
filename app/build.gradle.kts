@@ -13,8 +13,18 @@ android {
         applicationId = "com.example.speedguard"
         minSdk = 26
         targetSdk = 35
-        versionCode = 3
-        versionName = "1.2"
+        versionCode = 4
+        versionName = "1.3"
+    }
+
+    // key ថេរ — ដើម្បីឲ្យ APK ថ្មីដំឡើងពីលើកំណែចាស់បាន
+    signingConfigs {
+        getByName("debug") {
+            storeFile = file("debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
     }
 
     buildTypes {
