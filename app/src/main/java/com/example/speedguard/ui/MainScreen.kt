@@ -47,7 +47,10 @@ fun MainScreen(
     Column(Modifier.fillMaxSize()) {
         // ផែនទី + កាមេរ៉ាតូចនៅជ្រុង
         Box(Modifier.weight(1f).fillMaxWidth()) {
-            OsmMap(state.position, state.path, Modifier.fillMaxSize())
+            if (com.example.speedguard.BuildConfig.HAS_MAPS_KEY)
+                GoogleMapView(state.position, state.path, Modifier.fillMaxSize())
+            else
+                OsmMap(state.position, state.path, Modifier.fillMaxSize())
             CameraPreview(
                 onLimitDetected = onSignDetected,
                 modifier = Modifier
